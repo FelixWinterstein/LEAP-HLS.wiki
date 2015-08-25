@@ -33,6 +33,6 @@ Steps to build it:
 References:
 -------------
 
-[1] T. Kanungo, D. Mount, N. Netanyahu, C. Piatko, R. Silverman, and A. Wu, \u201cAn Efficient K-Means Clustering Algorithm: Analysis and Implementation,\u201d IEEE Trans. Pattern Anal. Mach. Intell., vol. 24, no. 7, pp. 881\u2013892, Jul. 2002.
+[1] T. Kanungo, D. Mount, N. Netanyahu, C. Piatko, R. Silverman, and A. Wu, "An Efficient K-Means Clustering Algorithm: Analysis and Implementation," IEEE Trans. Pattern Anal. Mach. Intell., vol. 24, no. 7, pp. 881-892, Jul. 2002.
 
-[2] F. Winterstein, K. Fleming, H.-J. Yang, S. Bayliss, G. Constantinides, \u201cMATCHUP: Memory Abstractions for Heap Manipulating Programs,\u201d in Proc. ACM/SIGDA Int. Symp. on Field-Programmable Gate Arrays (FPGA), 2015, pp. 136-145
+[2] F. Winterstein, K. Fleming, H.-J. Yang, S. Bayliss, G. Constantinides, "MATCHUP: Memory Abstractions for Heap Manipulating Programs," in Proc. ACM/SIGDA Int. Symp. on Field-Programmable Gate Arrays (FPGA), 2015, pp. 136-145
